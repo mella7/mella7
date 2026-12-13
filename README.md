@@ -1,7 +1,9 @@
 <h1 align="center">Mohamed Ali Mellah</h1>
 
+<p align="center"><sub><code>runAsUser: 0</code>, in life too</sub></p>
+
 <p align="center">
-  <b>IT Systems & Cloud Engineer</b> &nbsp;|&nbsp; 🥇 <b>Huawei ICT World Champion</b>, Shenzhen 2026 &nbsp;|&nbsp; Speaker at ContainerDays Hamburg & Cloud Identity Summit
+  <b>Cloud Security Engineer</b> &nbsp;|&nbsp; 🥇 <b>Huawei ICT World Champion</b>, Shenzhen 2026 &nbsp;|&nbsp; Speaker at ContainerDays Hamburg & Cloud Identity Summit
 </p>
 
 <p align="center">
@@ -10,14 +12,6 @@
   <a href="https://medium.com/@mellahmohamedali"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/medium-dark.svg"><img src="assets/buttons/medium-light.svg" width="23.5%" alt="Medium: @mellahmohamedali"></picture></a>
   <a href="mailto:med.ali@mella7.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/email-dark.svg"><img src="assets/buttons/email-light.svg" width="23.5%" alt="Email: med.ali@mella7.me"></picture></a>
 </p>
-
----
-
-I'm an enthusiastic and motivated engineer from Tunisia, living in Germany. I spend most of my time on Kubernetes and cloud security: what a container really does once it's running, and how much access a pipeline or a service account actually needs. I learn best by building things, breaking them, and then fixing them properly.
-
-I'm looking for my first full-time role in DevOps, DevSecOps or platform engineering. If you think I'd fit on your team, write to me at [med.ali@mella7.me](mailto:med.ali@mella7.me).
-
-> **More projects, talks and writing on my portfolio: [mella7.me](https://mella7.me)**
 
 ## Things I built
 
@@ -35,7 +29,7 @@ I'm looking for my first full-time role in DevOps, DevSecOps or platform enginee
       <h3><a href="https://github.com/mella7/cloudstack-dc">cloudstack-dc</a></h3>
       Self-service portal for an Apache CloudStack lab. You draw the network, review the Terraform plan, and nothing gets created until someone approves it.
       <br><br>
-      <sub>Python · FastAPI · React · Terraform</sub>
+      <sub>Go · FastAPI · React · Terraform</sub>
     </td>
   </tr>
 </table>
@@ -43,6 +37,10 @@ I'm looking for my first full-time role in DevOps, DevSecOps or platform enginee
 - [**k8s-attack-range**](https://github.com/mella7/k8s-attack-range) - a kind cluster that runs real attack scenarios and checks that Falco and Tetragon catch each one. CI fails if a detection stops firing.
 - [**docker-hardener**](https://github.com/mella7/docker_hardener) - Dockerfile security linter in Go. It scores the file, explains what's wrong and fixes what it safely can.
 - [**KubeAudit**](https://github.com/mella7/KubeAudit) - tamper-evident audit logging for a Kubernetes app, shipped to the Elastic Stack and mapped to ISO 27001 controls.
+
+## Open source
+
+I contribute to open source. [Here's everything I've opened or been part of](https://github.com/search?q=involves%3Amella7+-user%3Amella7&type=pullrequests&s=created&o=desc).
 
 ## Talks
 
