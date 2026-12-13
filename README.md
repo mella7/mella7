@@ -13,6 +13,14 @@
   <a href="mailto:med.ali@mella7.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/email-dark.svg"><img src="assets/buttons/email-light.svg" width="23.5%" alt="Email: med.ali@mella7.me"></picture></a>
 </p>
 
+---
+
+I spend most of my time on Kubernetes and cloud security: what a container really does once it's running, and how much access a pipeline or a service account actually needs. I learn best by building things, breaking them, and then fixing them properly.
+
+I'm looking for my first full-time role in DevOps, DevSecOps or platform engineering. If you think I'd fit on your team, write to me at [med.ali@mella7.me](mailto:med.ali@mella7.me).
+
+> **More projects, talks and writing on my portfolio: [mella7.me](https://mella7.me)**
+
 ## Things I built
 
 <table>
@@ -29,7 +37,7 @@
       <h3><a href="https://github.com/mella7/cloudstack-dc">cloudstack-dc</a></h3>
       Self-service portal for an Apache CloudStack lab. You draw the network, review the Terraform plan, and nothing gets created until someone approves it.
       <br><br>
-      <sub>Go · FastAPI · React · Terraform</sub>
+      <sub>Python · FastAPI · React · Terraform</sub>
     </td>
   </tr>
 </table>
@@ -61,7 +69,3 @@ Kubernetes, OpenShift, Helm, Argo CD, Terraform, GitHub Actions, GitLab CI, Falc
 </p>
 
 ---
-
-<p align="center">
-  Want the full picture? Projects, talks and articles are on <a href="https://mella7.me"><b>mella7.me</b></a>
-</p>
