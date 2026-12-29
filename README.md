@@ -48,21 +48,15 @@ I'm looking for my first full-time role in DevOps, DevSecOps or platform enginee
 
 ## Open source
 
-I started contributing in December 2026, mostly to Kubernetes projects. [Here's everything I've opened or been part of](https://github.com/search?q=involves%3Amella7+-user%3Amella7&type=pullrequests&s=created&o=desc).
+I contribute to open source, mostly to Kubernetes projects. [Here's everything I've opened or been part of](https://github.com/search?q=involves%3Amella7+-user%3Amella7&type=pullrequests&s=created&o=desc).
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mella7/mella7/output/oss-dark.svg">
-    <img alt="My pull requests to other open source projects, per week, with how many were merged" src="https://raw.githubusercontent.com/mella7/mella7/output/oss-light.svg" width="100%">
-  </picture>
-</p>
+A few that got merged lately:
 
-A few that got merged:
-
-- [**kubernetes/kubernetes**](https://github.com/kubernetes/kubernetes/pull/145294) - fix a panic in `kubectl describe` when an EndpointSlice port has no port number
-- [**kubernetes-csi/csi-driver-smb**](https://github.com/kubernetes-csi/csi-driver-smb/pull/1283) - keep the archived data when DeleteVolume is called again
-- [**kubermatic/kubeone**](https://github.com/kubermatic/kubeone/pull/4381) - restart kube-apiserver when the encryption configuration changes
-- [**kubermatic/machine-controller**](https://github.com/kubermatic/machine-controller/pull/2146) - stop retrying pod deletes and evictions in a loop during node drain
+- [**Kubernetes CSI #1283**](https://github.com/kubernetes-csi/csi-driver-smb/pull/1283) - stopped the SMB driver from deleting archived volume data when a delete is repeated
+- [**KubeOne #4381**](https://github.com/kubermatic/kubeone/pull/4381) - fixed encryption key rotation, which could leave every Secret in the cluster unreadable
+- [**Kubernetes #145294**](https://github.com/kubernetes/kubernetes/pull/145294) - fixed a `kubectl describe` crash on services and ingresses when an endpoint port has no number
+- [**Machine Controller #2146**](https://github.com/kubermatic/machine-controller/pull/2146) - fixed node drains that could hang forever when pod deletes kept failing
+- [**Machine Controller #2155**](https://github.com/kubermatic/machine-controller/pull/2155) - fixed Nutanix API calls failing after the session expired
 
 ## Talks
 
@@ -81,15 +75,6 @@ A few that got merged:
 </p>
 
 Kubernetes, OpenShift, Helm, Argo CD, Terraform, GitHub Actions, GitLab CI, Falco, Cilium, Prometheus, Grafana, AWS, Azure, Go, Python and Bash.
-
-## Activity graph
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mella7/mella7/output/activity-dark.svg">
-    <img alt="My GitHub contributions per day over the last 31 days" src="https://raw.githubusercontent.com/mella7/mella7/output/activity-light.svg" width="100%">
-  </picture>
-</p>
 
 <p align="center">
   <picture>
