@@ -3,7 +3,7 @@
 <p align="center"><sub><code>runAsUser: 0</code>, in life too</sub></p>
 
 <p align="center">
-  <b>Cloud Security Engineer</b> &nbsp;|&nbsp; 🥇 <b>Huawei ICT World Champion</b>, Shenzhen 2026 &nbsp;|&nbsp; Speaker at ContainerDays Hamburg & Cloud Identity Summit
+  <b>Cloud Security Engineer</b> &nbsp;|&nbsp; <b>Huawei ICT World Champion</b>, Shenzhen 2026 &nbsp;|&nbsp; Speaker at ContainerDays Hamburg & Cloud Identity Summit
 </p>
 
 <p align="center">
@@ -48,7 +48,21 @@ I'm looking for my first full-time role in DevOps, DevSecOps or platform enginee
 
 ## Open source
 
-I contribute to open source. [Here's everything I've opened or been part of](https://github.com/search?q=involves%3Amella7+-user%3Amella7&type=pullrequests&s=created&o=desc).
+I started contributing in December 2026, mostly to Kubernetes projects. [Here's everything I've opened or been part of](https://github.com/search?q=involves%3Amella7+-user%3Amella7&type=pullrequests&s=created&o=desc).
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mella7/mella7/output/oss-dark.svg">
+    <img alt="My pull requests to other open source projects, per week, with how many were merged" src="https://raw.githubusercontent.com/mella7/mella7/output/oss-light.svg" width="100%">
+  </picture>
+</p>
+
+A few that got merged:
+
+- [**kubernetes/kubernetes**](https://github.com/kubernetes/kubernetes/pull/145294) - fix a panic in `kubectl describe` when an EndpointSlice port has no port number
+- [**kubernetes-csi/csi-driver-smb**](https://github.com/kubernetes-csi/csi-driver-smb/pull/1283) - keep the archived data when DeleteVolume is called again
+- [**kubermatic/kubeone**](https://github.com/kubermatic/kubeone/pull/4381) - restart kube-apiserver when the encryption configuration changes
+- [**kubermatic/machine-controller**](https://github.com/kubermatic/machine-controller/pull/2146) - stop retrying pod deletes and evictions in a loop during node drain
 
 ## Talks
 
@@ -59,22 +73,16 @@ I contribute to open source. [Here's everything I've opened or been part of](htt
 
 ## What I work with
 
-Kubernetes, OpenShift, Helm, Argo CD, Terraform, GitHub Actions, GitLab CI, Falco, Cilium, Prometheus, Grafana, AWS, Azure, Go, Python and Bash.
-
-## GitHub Stats
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mella7/mella7/output/stats-dark.svg">
-    <img alt="My GitHub stats: stars, commits, pull requests, issues and contributions" src="https://raw.githubusercontent.com/mella7/mella7/output/stats-light.svg" width="49%" align="top">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mella7/mella7/output/top-langs-dark.svg">
-    <img alt="Languages I use most on GitHub" src="https://raw.githubusercontent.com/mella7/mella7/output/top-langs-light.svg" width="49%" align="top">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+    <img alt="Icons: Kubernetes, OpenShift, Helm, Argo CD, Terraform, GitHub Actions, GitLab, Docker, Cilium, Falco, Prometheus, Grafana, Go, Python, Bash, Linux" src="assets/stack-light.svg" width="504">
   </picture>
 </p>
 
-## Activity Graph
+Kubernetes, OpenShift, Helm, Argo CD, Terraform, GitHub Actions, GitLab CI, Falco, Cilium, Prometheus, Grafana, AWS, Azure, Go, Python and Bash.
+
+## Activity graph
 
 <p align="center">
   <picture>
@@ -91,3 +99,9 @@ Kubernetes, OpenShift, Helm, Argo CD, Terraform, GitHub Actions, GitLab CI, Falc
 </p>
 
 ---
+
+## Thanks for visiting
+
+Have a look around the repositories. If you want to work on something together or just talk Kubernetes, write to me at [med.ali@mella7.me](mailto:med.ali@mella7.me).
+
+<img src="https://komarev.com/ghpvc/?username=mella7&label=visitors&style=flat-square&color=0f766e" alt="Visitor counter">
