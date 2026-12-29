@@ -1,4 +1,4 @@
-name: Contribution snake
+name: Snake, stats and activity graph
 
 on:
   schedule:
@@ -22,6 +22,52 @@ jobs:
           outputs: |
             dist/github-snake.svg?palette=github-light&color_snake=#0f766e
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#2dd4bf
+
+      - name: Stats card (dark)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&hide_border=true&card_width=400&custom_title=My numbers&bg_color=0d1117&title_color=2dd4bf&icon_color=2dd4bf&text_color=c9d1d9
+          path: dist/stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          core_version: "2.3.1"
+          fail_on_error: "true"
+      - name: Stats card (light)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&hide_border=true&card_width=400&custom_title=My numbers&bg_color=ffffff&title_color=0f766e&icon_color=0f766e&text_color=24292f
+          path: dist/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          core_version: "2.3.1"
+          fail_on_error: "true"
+      - name: Top languages (dark)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide_border=true&card_width=400&bg_color=0d1117&title_color=2dd4bf&text_color=c9d1d9
+          path: dist/top-langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          core_version: "2.3.1"
+          fail_on_error: "true"
+      - name: Top languages (light)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide_border=true&card_width=400&bg_color=ffffff&title_color=0f766e&text_color=24292f
+          path: dist/top-langs-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          core_version: "2.3.1"
+          fail_on_error: "true"
+
+      # Saved as files, so the page still shows the last graph if the service is down.
+      - name: Activity graph
+        run: |
+          url="https://github-readme-activity-graph.vercel.app/graph?username=$GITHUB_REPOSITORY_OWNER&area=true&hide_border=true&custom_title=Contributions%20in%20the%20last%2031%20days"
+          curl -fsS --retry 3 --max-time 30 -o dist/activity-dark.svg "$url&bg_color=0d1117&color=c9d1d9&title_color=2dd4bf&line=2dd4bf&point=a5d6ff&area_color=2dd4bf"
+          curl -fsS --retry 3 --max-time 30 -o dist/activity-light.svg "$url&bg_color=ffffff&color=24292f&title_color=0f766e&line=0f766e&point=0a3069&area_color=0f766e"
+          grep -q 'class="ct-line"' dist/activity-dark.svg
+          grep -q 'class="ct-line"' dist/activity-light.svg
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4

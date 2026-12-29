@@ -61,6 +61,28 @@ I contribute to open source. [Here's everything I've opened or been part of](htt
 
 Kubernetes, OpenShift, Helm, Argo CD, Terraform, GitHub Actions, GitLab CI, Falco, Cilium, Prometheus, Grafana, AWS, Azure, Go, Python and Bash.
 
+## GitHub Stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mella7/mella7/output/stats-dark.svg">
+    <img alt="My GitHub stats: stars, commits, pull requests, issues and contributions" src="https://raw.githubusercontent.com/mella7/mella7/output/stats-light.svg" width="49%" align="top">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mella7/mella7/output/top-langs-dark.svg">
+    <img alt="Languages I use most on GitHub" src="https://raw.githubusercontent.com/mella7/mella7/output/top-langs-light.svg" width="49%" align="top">
+  </picture>
+</p>
+
+## Activity Graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mella7/mella7/output/activity-dark.svg">
+    <img alt="My GitHub contributions per day over the last 31 days" src="https://raw.githubusercontent.com/mella7/mella7/output/activity-light.svg" width="100%">
+  </picture>
+</p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mella7/mella7/output/github-snake-dark.svg">
