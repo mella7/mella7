@@ -42,6 +42,7 @@ I'm looking for my first full-time role in DevOps, DevSecOps or platform enginee
   </tr>
 </table>
 
+- [**agent-sandbox**](https://github.com/mella7/agent-sandbox) - runs code from AI agents in short-lived, locked-down Kubernetes pods and records what it tried to do with eBPF. An agent that tries something high-risk gets quarantined.
 - [**k8s-attack-range**](https://github.com/mella7/k8s-attack-range) - a kind cluster that runs real attack scenarios and checks that Falco and Tetragon catch each one. CI fails if a detection stops firing.
 - [**docker-hardener**](https://github.com/mella7/docker_hardener) - Dockerfile security linter in Go. It scores the file, explains what's wrong and fixes what it safely can.
 - [**KubeAudit**](https://github.com/mella7/KubeAudit) - tamper-evident audit logging for a Kubernetes app, shipped to the Elastic Stack and mapped to ISO 27001 controls.
